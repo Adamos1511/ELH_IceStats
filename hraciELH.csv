@@ -1,10 +1,10 @@
 ﻿JMÉNO;PŘÍJMENÍ;SMLOUVA;POZICE;TÝM;VĚK;DRŽENÍ HOLE;NÁRODNOST;Foto;Zdroj;
 Milan;Klouček;28/29+1;B;CBU;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kloucek.png?v=2;Motor ČB;30.04.1998
-Matyáš;Mařík;26/27+1;B;CBU;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Marik.png;Motor ČB;11.09.2006
+Matyáš;Mařík;27/28;B;CBU;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Marik.png;Motor ČB;11.09.2006
 Jan;Strmeň;26/27+1;B;CBU;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Strmen.png;Motor ČB;26.12.1991
 Ondřej;Kachyňa;27/28;O;CBU;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kachyna.png;Motor ČB;30.04.1998
 Tomáš;Kundrátek;27/28;O;CBU;36;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kundratek.png;Motor ČB;26.12.1989
-Graeme;McCormack;26/27;O;CBU;35;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/McCormack.png;Veru Masatova photo;22.04.1991
+Graeme;McCormack;28/29;O;CBU;35;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/McCormack.png;Veru Masatova photo;22.04.1991
 Václav;Nedorost;28/29;O;CBU;18;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nedorost.png;Motor ČB;13.03.2008
 Lucas;Nordsäter;26/27;O;CBU;28;L;SWE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nordsäter.png;Motor ČB;08.10.1998
 Pavel;Pýcha;26/27;O;CBU;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pycha.png;Motor ČB;02.02.1996
@@ -18,7 +18,7 @@ Samuel;Drančák;27/28+1;C;CBU;20;L;CZE;https://raw.githubusercontent.com/Adamos
 Tomáš;Chlubna;26/27+1;RW;CBU;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chlubna.png;Motor ČB;06.07.2002
 Marek;Hejduk;26/27;RW;CBU;22;P;USA;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hejduk.png;Motor ČB;03.01.2004
 Štěpán;Hoch;27/28;LW;CBU;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hoch.png;Motor ČB;11.10.2006
-Matyáš;Humeník;26/27+1;RW;CBU;19;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Humenik.png;Motor ČB;08.12.2006
+Matyáš;Humeník;26/27+1;RW;CBU;20;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Humenik.png;Motor ČB;08.12.2006
 Josef;Koláček;27/28;RW;CBU;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kolacek.png;Motor ČB;06.09.2002
 Róbert;Lantoši;27/28;RW/C;CBU;31;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lantosi.png;Motor ČB;24.09.1995
 Jakub;Lev;27/28+1;F;CBU;19;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lev.png;Motor ČB;26.03.2007
@@ -30,377 +30,377 @@ Matěj;Toman;27/28;C;CBU;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/E
 Marek;Zachar;27/28+1;C;CBU;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zachar.png;Motor ČB;11.06.1998
 Adam;Brízgala;29/30;B;KLA;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Brizgala.png;Rytíři Kladno;19.06.1998
 Dominik;Pavlát ;27/28+1;B;KLA;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pavlat.png;Deník.cz;11.11.1999
-Jéremie;Blain;26/27;O;KLA;34;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Blain.png;Rytíři Kladno;19.03.1992
-Michal;Houdek;26/27;O;KLA;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Houdek.png;Rytíři Kladno;11.06.2000
-Martin;Jandus;26/27;O;KLA;28;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Jandus.png;Rytíři Kladno;02.12.1997
-Michal;Kempný;26/27;O;KLA;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kempny.png;Idnes.cz;08.09.1990
-Martin;Matějíček;26/27+1;O;KLA;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Matejicek.png;Rytíři Kladno;05.08.2005
-Griffin;Mendel;28/29;O;KLA;27;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mendel.png;Rytíři Kladno;18.02.1999
-Phil;Pietroniro;26/27;O;KLA;32;P;ITA;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pietroniro.png;Rytíři Kladno;27.05.1994
-Adam;Rulík;26/27;O;KLA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rulik.png;Idnes.cz;13.11.1996
-Tomáš;Tomek;26/27+1;O;KLA;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Tomek.png;Rytíři Kladno;13.11.2002
-Tomáš;Vandas;26/27+1;O;KLA;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vandas.png;Isport.cz;31.08.2005
-Filip;Westerlund;26/27;O;KLA;27;P;SWE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Westerlund.png;Eliteprospects.com;17.04.1999
-Daniel;Audette;27/28+1;C/LW;KLA;30;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Audette.png;Idnes.cz;06.05.1996
-Adam;Bareš;26/27;F;KLA;22;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Bares.png;Rytíři Kladno;21.03.2004
-Ondřej;Bláha;26/27;LW;KLA;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Blaha.png;Rytíři Kladno;02.06.2000
-Miroslav;Forman;26/27;RW;KLA;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Forman.png;Idnes.cz;12.08.1990
-Nicolas;Hlava;27/28;LW/RW;KLA;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hlava .png;Rytíři Kladno;17.05.1994
-Kryštof;Hrabík;27/28;F;KLA;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrabik K..png;Veru Masatova photo;24.09.1999
-Kelly;Klíma;27/28;RW;KLA;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Klima Kel..png;Idnes.cz;05.06.1997
-Jakub;Konečný;29/30;C;KLA;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Konecny.png;Rytíři Kladno;19.06.2002
-Adam;Kubík;28/29;LW;KLA;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kubik.png;Sport.cz;21.10.1998
-Oskar;Lisler;26/27;LW/RW;KLA;20;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lisler.png;Rytíři Kladno;16.06.2006
-Marcel;Marcel;27/28+1;LW/RW;KLA;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Marcel.png;Isport.cz;31.10.2003
-Niko;Ojamaki;27/28;RW;KLA;31;P;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ojamaki.png;Rytíři Kladno;17.06.1995
-Filip;Přikryl;27/28;C/LW;KLA;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Prikryl.png;Rytíři Kladno;02.04.2001
-Sebastián;Redlich;26/27+1;F;KLA;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Redlich S..png;Rytíři Kladno;10.03.2004
+Michal;Houdek;28/29;O;KLA;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Houdek.png;Rytíři Kladno;19.03.1992
+Martin;Jandus;26/27;O;KLA;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Jandus.png;Rytíři Kladno;11.06.2000
+Michal;Kempný;26/27;O;KLA;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kempny.png;Idnes.cz;02.12.1997
+Martin;Matějíček;26/27+1;O;KLA;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Matejicek.png;Rytíři Kladno;08.09.1990
+Griffin;Mendel;28/29;O;KLA;27;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mendel.png;Rytíři Kladno;05.08.2005
+Phil;Pietroniro;27/28;O;KLA;32;P;ITA;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pietroniro.png;Rytíři Kladno;18.02.1999
+Adam;Rulík;26/27;O;KLA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rulik.png;Idnes.cz;27.05.1994
+Tomáš;Tomek;26/27+1;O;KLA;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Tomek.png;Rytíři Kladno;13.11.1996
+Tomáš;Vandas;26/27+1;O;KLA;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vandas.png;Isport.cz;13.11.2002
+Filip;Westerlund;26/27;O;KLA;27;P;SWE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Westerlund.png;Eliteprospects.com;31.08.2005
+Daniel;Audette;27/28+1;C/LW;KLA;30;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Audette.png;Idnes.cz;17.04.1999
+Adam;Bareš;26/27;F;KLA;22;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Bares.png;Rytíři Kladno;06.05.1996
+Ondřej;Bláha;26/27;LW;KLA;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Blaha.png;Rytíři Kladno;21.03.2004
+Miroslav;Forman;26/27;RW;KLA;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Forman.png;Idnes.cz;02.06.2000
+Nicolas;Hlava;27/28;LW/RW;KLA;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hlava .png;Rytíři Kladno;12.08.1990
+Kryštof;Hrabík;27/28;F;KLA;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrabik K..png;Veru Masatova photo;17.05.1994
+Kelly;Klíma;27/28;RW;KLA;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Klima Kel..png;Idnes.cz;24.09.1999
+Jakub;Konečný;29/30;C;KLA;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Konecny.png;Rytíři Kladno;05.06.1997
+Adam;Kubík;28/29;LW;KLA;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kubik.png;Sport.cz;19.06.2002
+Oskar;Lisler;26/27;LW/RW;KLA;20;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lisler.png;Rytíři Kladno;21.10.1998
+Marcel;Marcel;27/28+1;LW/RW;KLA;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Marcel.png;Isport.cz;16.06.2006
+Niko;Ojamaki;27/28;RW;KLA;31;P;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ojamaki.png;Rytíři Kladno;31.10.2003
+Filip;Přikryl;27/28;C/LW;KLA;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Prikryl.png;Rytíři Kladno;17.06.1995
+Sebastián;Redlich;26/27+1;F;KLA;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Redlich S..png;Rytíři Kladno;02.04.2001
+Tristen;Robins;26/27+1;C;KLA;25;P;CAN;;;10.03.2004
 Martin;Ryšavý;26/27;LW;KLA;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rysavy.png;Rytíři Kladno;06.03.2003
-Samuel;Vigneault;26/27;C;KLA;31;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vigneault.png;Rytíři Kladno;07.09.1995
+Samuel;Vigneault;27/28;C;KLA;31;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vigneault.png;Rytíři Kladno;07.09.1995
 Jan;Kavan;28/29;B;KOM;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kavan.png;Kometa Brno;20.07.2005
-Eugen;Rabčan;26/27;B;KOM;25;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rabcan.png;Sport.sk;28.06.2001
+Eugen;Rabčan;27/28;B;KOM;25;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rabcan.png;Sport.sk;28.06.2001
 Aleš;Stezka;27/28;B;KOM;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Stezka.png;Kometa Brno;06.01.1997
-Tadeáš;Beroun;J;O;KOM;18;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Beroun.png;Kometa Brno;30.05.2008
+Tadeáš;Beroun;27/28;O;KOM;18;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Beroun.png;Kometa Brno;30.05.2008
 Michal;Gulaši;26/27;O;KOM;40;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Gulasi.png;Kometa Brno;18.07.1986
 Aaron;Irving;26/27+1;O;KOM;30;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Irving.png;;03.03.1996
-Filip;Král;27/28;O;KOM;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kral.png;Kometa Brno;20.10.1999
-Radek;Kučeřík;26/27;O;KOM;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kucerik.png;Brnensky.denik.cz;21.12.2001
-Dalimil;Mikyska;26/27;O;KOM;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mikyska.png;Kometa Brno;16.08.1999
+Filip;Král;28/29;O;KOM;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kral.png;Kometa Brno;20.10.1999
+Radek;Kučeřík;28/29;O;KOM;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kucerik.png;Brnensky.denik.cz;21.12.2001
+Dalimil;Mikyska;27/28;O;KOM;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mikyska.png;Kometa Brno;16.08.1999
 Richard;Nedomlel;28/29;O;KOM;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nedomlel.png;Facebook Kometa Brno;01.07.1993
 Luke;Witkowski;26/27;O;KOM;36;P;USA;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Witkowski.png;Hokej.cz;14.04.1990
 Libor;Zábranský;27/28;O;KOM;26;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zabransky.png;Kometa Brno;26.05.2000
-Jakub;Zubíček;27/28+1;O;KOM;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zubicek.png;Facebook Kometa Brno;04.02.2006
-Jakub;Brabenec;27/28+1;C/LW;KOM;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Brabenec.png;Hokej.cz;11.09.2003
-Lukáš;Cingel;26/27;C;KOM;34;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Cingel.png;Kometa Brno;10.06.1992
-Jan;Ekrt;26/27;C;KOM;22;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ekrt.png;Kometa Brno;05.09.2004
-Jakub;Flek;27/28+1;LW/RW;KOM;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Flek.png;Kometa Brno;24.12.1992
-Danny;Chludil;26/27+1;LW;KOM;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chludil.png;Kometa Brno;19.06.2006
-Arttu;Ilomaki;26/27;C/RW;KOM;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ilomaki.png;Idnes.cz;12.06.1991
-Andrej;Kollár;26/27;C/W;KOM;27;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kollar.png;Kometa Brno;04.11.1999
-Michal;Kunc;26/27;LW/RW;KOM;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kunc.png;Livesport.cz;31.10.2000
-Silvester;Kusko;27/28;C/LW;KOM;31;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kusko.png;Kometa Brno;02.05.1995
-Robert;Leino;26/27;C;KOM;33;P;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Leino.png;Isport.cz;14.04.1993
-David;Moravec;26/27;LW;KOM;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Moravec.png;Isport.cz;24.05.2005
-Kristián;Pospíšil;29/30;LW;KOM;30;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pospisil.png;Isport.cz;22.04.1996
-Tomáš;Selič;J;RW;KOM;17;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Selic.png;Kometa Brno;08.05.2009
-Jan;Suss;26/27;C;KOM;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Suss.png;Kometa Brno;05.01.1999
-Maxim;Vehovský;26/27;RW/LW;KOM;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vehovsky.png;Kometa Brno;08.01.2005
-Tomáš;Vondráček;28/29;LW/RW;KOM;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vondracek.png;Veru Masatova photo;16.02.1991
-Adam;Zbořil;27/28;C/LW;KOM;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zboril A..png;Oneplaysport;28.08.1995
-Hynek;Zohorna;26/27;RW/C;KOM;36;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zohorna H..png;Kometa Brno;01.08.1990
-Tomáš;Zohorna;26/27+1;C/LW;KOM;38;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zohorna T..png;Kometa Brno;03.01.1988
-Dominik;Frodl;28/29;B;KVA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Frodl.jpg;Veru Masatova photo;16.04.1996
-Daniel;Král;26/27;B;KVA;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kral D..jpg;Veru Masatova photo;03.08.2003
-Daniel;Brickley;26/27+1;O;KVA;31;L;USA;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Brickley.png;Karlovy Vary;30.03.1995
-Kryštof;Dyk;26/27;O;KVA;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Dyk.png;Karlovy Vary;03.06.2007
-Elmeri;Eronen;26/27+1;O;KVA;31;P;FIN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Eronen.png;Karlovy Vary;27.01.1995
-Matteo;Kočí;29/30;O;KVA;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koci.png;Karlovy Vary;07.06.2005
-Pavel;Kůrka;J;O;KVA;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kurka.png;Karlovy Vary;14.06.2008
-Roberts;Mamčics;26/27;O;KVA;31;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mamcics.png;Karlovy Vary;06.04.1995
-Josef;Myšák;26/27;O;KVA;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mysak.png;Deník.cz;08.09.1999
-Quinn;Schmiemann;26/27+1;O;KVA;25;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Schmiemann.png;hockeydb.com;27.07.2001
-Tobias;Winberg;26/27+1;O;KVA;28;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Winberg.png;Drbna.cz;02.10.1998
-Ondřej;Beránek;27/28;LW/RW;KVA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Beranek O..jpg;Veru Masatova photo;21.12.1995
-Jan;Bambula;27/28;LW;KVA;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Bambula.png;Eliteprospects.com;20.12.2000
-Jiří;Černoch;28/29;C/RW;KVA;30;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cernoch.jpg;Veru Masatova photo;01.09.1996
-Haralds;Egle;26/27;C/RW;KVA;30;P;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Egle.png;Karlovy Vary;05.11.1996
-Vít;Jiskra;27/28;C/LW;KVA;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jiskra.jpg;Veru Masatova photo;29.05.2001
-Nick;Jones;26/27;C/RW;KVA;30;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jones.jpg;Veru Masatova photo;02.06.1996
-Filip;Koffer;27/28;RW/LW;KVA;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koffer.jpg;Veru Masatova photo;03.04.2001
-Jakub;Minárik;26/27;C;KVA;26;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Minarik.png;Karlovy Vary;06.07.2000
-Tomáš;Redlich;27/28;LW/RW;KVA;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Redlich T..png;Denik.cz;12.02.1993
-Robin;Sapoušek;26/27;C;KVA;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sapousek.jpg;Veru Masatova photo;11.03.2004
-David;Šťastný;26/27;LW;KVA;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Stastny.jpg;Veru Masatova photo;23.03.1993
-Petr;Tomek;J;C;KVA;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tomek P..jpg;Veru Masatova photo;23.10.2008
-Matyáš;Váňa;26/27;C;KVA;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vana.png;Karlovy Vary;14.04.2005
-Petr;Kváča;28/29;B;LIB;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kvaca.png?v=2;Liberec;12.09.1997
-Petr;Hamalčík;26/27;B;LIB;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hamalcik.png?v=2;české noviny;02.10.2000
-Layton;Ahac;26/27;O;LIB;25;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ahac.png?v=2;Liberec;22.02.2001
-Tomáš;Galvas;27/28;O;LIB;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Galvas.png;Sport.cz;11.02.2006
-Tomáš;Hanousek;26/27+1;O;LIB;28;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hanousek.png?v=2;Eliteprospects.com;03.06.1998
-Michal;Ivan;26/27;O;LIB;27;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ivan.png?v=2;Liberec;18.11.1999
-Lukáš;Kachlíř;28/29;O;LIB;17;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kachlir.png?v=2;Drbna.cz;05.09.2009
-Radim;Šimek;29/30;O;LIB;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Simek.png?v=2;iDnes.cz;20.09.1992
-Denis;Zeman;29/30;O;LIB;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zeman.png?v=2;Liberec;06.12.2000
-Kristaps;Zile;28/29;O;LIB;28;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zile.png?v=2;Liberec;24.12.1997
-Martin;Faško-Rudáš;27/28+1;RW/LW;LIB;26;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Fasko-Rudas.png?v=2;Liberec;10.08.2000
-Tomáš;Filippi;26/27;C;LIB;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Filippi.png?v=2;Liberec;04.05.1992
-Jakub;Hujer;27/28+1;LW/C;LIB;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hujer.png?v=2;Hokej.cz;17.06.2004
-Filip;Jansa;27/28;LW;LIB;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jansa.png?v=2;Hokej.cz;08.08.2002
-Radan;Lenc;27/28;LW/RW;LIB;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Lenc.png?v=2;Hokej.cz;30.07.1991
-Adam;Musil;26/27;C/LW;LIB;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Musil A..png;Liberec;26.03.1997
-Adam;Najman;27/28;C/LW;LIB;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Najman.png?v=2;Liberec;07.01.2001
-Jaromír;Peréz;27/28;LW/RW;LIB;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Perez.png?v=2;Liberec;27.07.2005
-Servác;Petrovský;27/28+1;C/RW;LIB;22;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Petrovsky.png?v=2;sportovy.cas.sk;10.08.2004
-Ondřej;Procházka;26/27+1;LW;LIB;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Prochazka.png?v=2;iDnes.cz;31.08.1997
-Jaromír;Pytlík;26/27+1;C/RW;LIB;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pytlik.png?v=2;Liberec;25.09.2001
-Jakub;Rychlovský;27/28;LW/RW;LIB;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Rychlovsky.png?v=2;Liberec;07.08.2001
-Filip;Sandberg;27/28;C/RW;LIB;32;P;SWE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sandberg.png?v=2;Liberec;23.07.1994
-Jaroslav;Vlach;26/27;LW;LIB;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vlach.png?v=2;Facebook - Hokej a vše kolem;06.04.1992
-Pavel;Čajan;26/27+1;B;LIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cajan.png?v=2;Verva Litvínov;13.10.2002
-Adam;Kubík;26/27;B;LIT;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kubik A..png;Verva Litvínov;08.01.2004
-Matěj;Tomek;26/27;B;LIT;29;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tomek M..png;Verva Litvínov;24.05.1997
-Ondřej;Baláž;26/27;O;LIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Balaz.png?v=2;Verva Litvínov;26.11.2002
-Vít;Beran;26/27;O;LIT;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Beran.png?v=2;Eliteprospects.com;30.01.2004
-Kevin;Czuczman;27/28;O;LIT;35;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Czuczman.png?v=2;Verva Litvínov;09.01.1991
-Vojtěch;Husinecký;26/27+1;O;LIT;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Husinecky.png?v=2;Verva Litvínov;29.08.2005
-Janis;Jaks;26/27;O;LIT;30;P;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jaks.png?v=2;Sport.cz;22.08.1995
-Michal;Moravčík;26/27;O;LIT;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Moravcik.png?v=2;iRozhlas.cz;07.12.1994
-Adam;Polášek;27/28;O;LIT;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Polasek.png?v=2;Verva Litvínov;12.07.1991
-Petr;Soušek;26/27+1;O;LIT;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sousek.png;Eliteprospects.com;05.10.2006
-Stanislav;Svozil;27/28;O;LIT;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Svozil.png;Kometa Brno;17.01.2003
-Filip;Tittl;27/28+1;O;LIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Tittl.png;Slavia Praha;16.04.2007
-Jonáš;Bednařík;26/27+1;C;LIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Bednarik.png?v=2;Verva Litvínov;20.06.2007
-Michal;Gut;26/27+1;C;LIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Gut.png?v=2;Verva Litvínov;16.08.2002
-Martin;Havelka;27/28;LW/RW;LIT;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Havelka.png?v=2;Verva Litvínov;07.05.1998
-Josef;Jícha;26/27;C/LW;LIT;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jicha.png?v=2;Verva Litvínov;24.06.1997
-Ondřej;Jurčík;26/27+1;C;LIT;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jurcik.png?v=2;Verva Litvínov;28.06.1992
-David;Kämpf;28/29;C;LIT;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kampf.png?v=2;Sport.cz;12.01.1995
-David;Kaše;28/29;C/LW;LIT;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kase D..png;iSport.cz;28.01.1997
-Ondřej;Kaše;28/29;RW;LIT;31;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kase O..png;iDnes.cz;08.11.1995
-Petr;Koblasa;27/28;RW;LIT;33;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koblasa.png?v=2;Verva Litvínov;07.11.1993
-Matěj;Maštalířský;26/27;LW/RW;LIT;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mastalirsky.png?v=2;Verva Litvínov;10.07.2005
-Theodor;Pištěk;26/27;RW/LW;LIT;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pistek.png?v=2;Oneplaysport.cz;26.06.2001
-Matuš;Sukel;26/27;C;LIT;30;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sukel.png?v=2;Verva Litvínov;23.01.1996
-Viktor;Šámal;26/27+1;F;LIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Samal.png?v=2;Verva Litvínov;05.05.2007
-Tomáš;Urban;Hostování;C/LW;LIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Urban.png;Verva Litvínov;20.02.2002
-Pawel;Zygmunt;26/27;RW;LIT;27;P;POL;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zygmunt.png?v=2;Sport.cz;19.11.1999
-Dominik;Furch;26/27;B;MBL;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Furch.png?v=2;Veru Masatova photo;19.04.1990
-Vojtěch;Mokry;28/29;B;MBL;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mokry.png?v=2;Mlada Boleslav;22.06.2001
-Vojtěch;Budík;26/27;O;MBL;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Budik.png?v=2;Mlada Boleslav;29.01.1998
-Adam Martin;Hlinský;26/27;O;MBL;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hlinsky.png?v=2;Mlada Boleslav;29.05.2006
-Adam;Jánošík;27/28;O;MBL;34;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Janosik.png?v=2;Mlada Boleslav;07.09.1992
-Karel;Křepelka;27/28;O;MBL;23;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Krepelka.png?v=2;Mlada Boleslav;17.09.2003
-Šimon;Kubíček;27/28;O;MBL;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kubicek.png?v=2;Mlada Boleslav;19.12.2001
-David;Moravec;27/28;O;MBL;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Moravec D..png;Mlada Boleslav;18.09.2003
-Filip;Pavlík;26/27;O;MBL;34;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pavlik F..png;Mlada Boleslav;20.07.1992
-Martin;Skarberg;27/28;O;MBL;23;L;SWE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Skarberg.png?v=2;hokej.cz;26.03.2003
-Adam;Vlasák;26/27;O;MBL;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vlasak.png?v=2;Mlada Boleslav;11.08.2005
-Vojtěch;Vochvest;26/27;O;MBL;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vochvest.png?v=2;Mlada Boleslav;20.10.2005
-Petr;Zámorský;27/28;O;MBL;34;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zamorsky.png?v=2;Mlada Boleslav;03.08.1992
-Jan;Buchtele;26/27;LW;MBL;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Buchtele.png?v=2;Mlada Boleslav;21.07.1990
-Tomáš;Fořt;27/28;C;MBL;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Fort.png?v=2;Veru Masatova photo;07.05.1992
-Matěj;Gardoň;28/29;LW;MBL;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Gardon.png?v=2;Mlada Boleslav;24.02.2004
-Felikss;Gavars;26/27;F;MBL;24;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Gavars.png?v=2;Mlada Boleslav;15.05.2002
-Dávid;Gríger;27/28;C/RW;MBL;32;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Griger.png?v=2;Oneplay sport;28.11.1994
-Tomáš;Hyka;26/27;RW;MBL;33;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hyka.png;Veru Masatova photo;23.03.1993
-Steven;Jandric;26/27;LW;MBL;29;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jandric.png?v=2;Mlada Boleslav;18.08.1997
-Radek;Koblížek;27/28;RW/LW;MBL;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koblizek.png?v=2;Mlada Boleslav;20.10.1997
-Patrik;Král;26/27;F;MBL;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kral P..png;Mlada Boleslav;09.05.2006
-Jakub;Lichtag;26/27;LW/RW;MBL;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Lichtag.png?v=2;Mlada Boleslav;09.03.2002
-Vojtěch;Malínek;27/28;C;MBL;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Malinek.png?v=2;Mlada Boleslav;12.10.2004
-Jordan;Martel;26/27+1;RW/LW;MBL;28;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Martel.png?v=2;sport.cz;24.02.1998
-Imrich;Maxin;J;F;MBL;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Maxin.png?v=2;Mlada Boleslav;04.07.2007
-Antoine;Morand;26/27;C/W;MBL;27;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Morand.png?v=2;Mladá Boleslav;18.02.1999
-Aleksi;Rekonen;27/28;LW/C;MBL;33;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Rekonen.png?v=2;Mlada Boleslav;23.07.1993
-Pavol;Skalický;28/29;C/RW;MBL;31;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Skalicky.png?v=2;Veru Masatova photo;09.10.1995
-Jan;Závora;26/27;C;MBL;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zavora.png?v=2;Mlada Boleslav;08.08.2002
-Jan;Kasal;26/27;B;MHK;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kasal.png?v=2;Mountfield hk;22.02.2005
-Stanislav;Škorvánek;27/28;B;MHK;30;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Skorvanek.png?v=2;Veru Masatova photo;31.01.1996
-Tomáš;Vomáčka;27/28;B;MHK;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vomacka.png?v=2;Mountfield hk;02.05.1999
-Štěpán;Černý;26/27+1;O;MHK;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cerny S..png;Mountfield hk;26.04.2007
-Petr;Kalina;27/28;O;MHK;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kalina.png?v=2;Veru Masatova photo;09.07.1997
-Anders;Koch;26/27+1;O;MHK;29;L;DEN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koch A..png;Mountfield hk;02.10.1997
-T.J.;Melancon;26/27;O;MHK;30;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Melancon.png?v=2;Livesport;04.07.1996
-Dávid;Mudrák;27/28;O;MHK;25;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mudrak.png?v=2;Hokej.cz;13.02.2001
-Martin;Pláněk;26/27+1;O;MHK;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Planek.png?v=2;Veru Masatova photo;12.07.1991
-David;Sýkora;27/28;O;MHK;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sykora.png?v=2;Mountfield hk;08.05.2001
-Ondřej;Vála;28/29;O;MHK;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vala.png;Motor ČB;13.04.1998
-Michael;Vukojevič;27/28;O;MHK;25;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vukojevic.png?v=2;Veru Masatova photo;08.06.2001
-Viliam;Čacho;27/28;C;MHK;28;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cacho.png?v=2;Hokej.cz;14.10.1998
-Aleš;Jergl;28/29;RW;MHK;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jergl.png?v=2;Veru Masatova photo;18.04.1994
-Kevin;Klíma;27/28;LW/C;MHK;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Klima Kev..jpg;Veru Masatova photo;05.06.1997
-Martin;Kohout;27/28;LW;MHK;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kohout.png?v=2;Hokej.cz;17.01.1995
-Robert;Kousal;26/27+1;C/LW;MHK;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kousal R..png;Mountfield hk;07.10.1990
-Patrik;Miškář;27/28;C;MHK;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Miskar.png?v=2;Livesport.cz;29.03.1996
-Markus;Nenonen;26/27;LW/RW;MHK;34;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Nenonen.png?v=2;Mountfield hk;29.10.1992
-Dominik;Pavlík;27/28;C;MHK;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pavlik D..png;Mountfield hk;27.03.2007
-Radovan;Pavlík;28/29;LW/RW;MHK;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pavlik R..png;Hokej.cz;18.02.1998
-Jordann;Perret;27/28;RW;MHK;32;L;FRA;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Perret.png?v=2;Mountfield hk;15.10.1994
-Radek;Pilař;26/27+1;F/D;MHK;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pilar.png?v=2;Hokej.cz;08.07.1996
-Lukáš;Radil;26/27;LW/RW;MHK;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Radil.png?v=2;Sport.cz;05.08.1990
-Alex;Tamáši;28/29;C;MHK;28;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tamasi.png?v=2;Rimava.sk;25.03.1998
-Ondrej;Tariška;27/28+1;F;MHK;18;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tariska.png?v=2;Mountfield hk;01.02.2008
-Jan;Vyvial;26/27+1;F;MHK;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vyvial.png?v=2;Mountfield hk;23.07.2006
-Patrik;Zdráhal;27/28;LW/RW;MHK;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zdrahal.png?v=2;Salonkyhk.cz;09.04.1995
-Oldřich;Cichoň;26/27;B;OLO;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cichon.png?v=2;Olomouc;13.02.2002
-Matěj;Machovský;27/28;B;OLO;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Machovsky.png?v=2;Fb - Olomouc;25.07.1993
-Trevor;Cosgrove;26/27;O;OLO;29;L;USA;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cosgrove.png?v=2;Olomouc;04.06.1997
-Tomáš;Černý;27/28;O;OLO;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cerny.png?v=2;Olomouc;15.08.1997
-Ralfs;Freibergs;26/27+1;O;OLO;35;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Freibergs.png;Oneplaysport;17.05.1991
-Petr;Gewiese;27/28;O;OLO;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Gewiese.png;Mladá Boleslav;11.03.1993
-Michal;Hrádek;26/27;O;OLO;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hradek.png?v=2;Oneplaysport;06.02.2002
-Jiří;Ondrušek;26/27;O;OLO;40;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ondrusek.png?v=2;Olomouc;02.04.1986
-Dalibor;Řezníček;26/27;O;OLO;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Reznicek.png?v=2;Olomouc;25.08.1991
-Adam;Rutar;27/28;O;OLO;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Rutar.png?v=2;Olomouc;06.09.2001
-Evan;Stella;26/27;O;OLO;25;L;SWE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Stella.png?v=2;Olomouc;11.05.2001
-Lukáš;Anděl;26/27;C;OLO;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Andel.png?v=2;Olomouc;24.09.1997
-Carl;Berglund;26/27;C/LW;OLO;26;L;SWE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Berglund.png;ESPN;16.01.2000
-Daniel;Herčík;27/28+1;RW/LW;OLO;23;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hercik.png;Dynamo Pardubice;16.05.2003
-Jakub;Kos;26/27;LW/C;OLO;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kos.png;Hokej.cz;30.05.2003
-Rok;Macuh;26/27;C/LW;OLO;29;L;SLO;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Macuh.png?v=2;Olomouc;19.04.1997
-Ondřej;Matýs;26/27;LW;OLO;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Matys.png?v=2;Olomouc;28.05.1999
-Daniel;Ministr;26/27;LW/RW;OLO;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ministr.png?v=2;Olomouc;20.12.2002
-Jakub;Navrátil;27/28;LW;OLO;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Navratil.png?v=2;Olomouc;26.05.1999
-Jakub;Orsava;26/27;LW/RW;OLO;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Orsava.png?v=2;Olomouc;27.02.1991
-Karel;Plášek;27/28;LW;OLO;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Plasek.png?v=2;olomoucky.rej.cz;28.07.2000
-Matúš;Spodniak;26/27;C/LW;OLO;28;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Spodniak.png;Elite Prospect;30.03.1997
-Martin;Štohanzl;27/28;C;OLO;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Stohanzl.png?v=2;Olomouc;22.12.1997
-Michal;Tomeček;27/28;C/LW;OLO;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tomecek.png?v=2;Olomouc;16.08.1999
-David;Vitouch;27/28+1;C/LW;OLO;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vitouch D..png;Idnes.cz;29.02.2004
-Michal;Vitouch;27/28;F;OLO;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vitouch M..png;Olomouc;18.09.2001
-Malcolm;Subban;26/27;B;PCE;32;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Subban.png;Pardubice;24.07.2003
-Roman;Will;27/28;B;PCE;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Will.png;Veru Masatova photo;21.12.1993
-Peter;Čerešňák;27/28;O;PCE;33;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ceresnak.png;Veru Masatova photo;22.05.1992
-Tomáš;Dvořák;28/29;O;PCE;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Dvorak.png;Veru Masatova photo;26.01.1993
-Daniel;Gazda;27/28;O;PCE;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Gazda.png;Pardubice;07.05.1995
-Jan;Košťálek;26/27;O;PCE;31;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kostalek.png;Elite Prospect;13.08.1997
-John;Ludvig;27/28;O;PCE;26;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ludvig.png;Pardubice;17.02.1995
-Jan;Ščotka;27/28;O;PCE;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Scotka.png;Eliteprospects.com;02.08.2000
-Miguel;Tourigny;26/27+1;O;PCE;24;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tourigny.png;isport.cz;20.05.1996
-Teodor;Vápeník;26/27;O;PCE;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vapenik.png;Pardubice;09.02.2002
-Roman;Červenka;27/28;LW/RW;PCE;40;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cervenka.png;Veru Masatova photo;16.04.2007
-Martin;Kaut;33/34;RW;PCE;27;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kaut.png;Veru Masatova photo;10.12.1985
-Miloš;Kelemen;29/30;RW/LW;PCE;27;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kelemen.png;Veru Masatova photo;02.10.1999
-Jáchym;Kondelík;29/30;C;PCE;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kondelik.png;Veru Masatova photo;06.07.1999
-Jakub;Lauko;27/28;C/LW;PCE;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Lauko.png;Veru Masatova photo;21.12.1999
-Jan;Mandát;27/28;C/LW;PCE;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mandat.png;Veru Masatova photo;28.03.2000
-Tomáš;Nosek;30/31;C/LW;PCE;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Nosek.png;Pardubice;18.11.1995
-Patrik;Poulíček;26/27;C;PCE;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Poulicek.png;hokej.cz;01.09.1992
-Lukáš;Sedlák;29/30;C/LW;PCE;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sedlak.png;Veru Masatova photo;10.06.1993
-Jiří;Smejkal;28/29;LW/C;PCE;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Smejkal.png;Veru Masatova photo;25.02.1993
-Vladimír;Sobotka;26/27;C/LW;PCE;39;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sobotka.png;Pardubice;05.11.1996
-Matěj;Stránský;29/30;RW/LW;PCE;33;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Stransky.png;Pardubice;02.07.1987
-David;Tomášek;30/31;C/RW;PCE;30;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tomasek.png;Pardubice;11.07.1993
-Matúš;Válek;27/28+1;LW/C;PCE;17;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Valek.png?v=2;Pardubice;10.02.1996
-Nick;Malík;27/28;B;PLZ;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Malik.png;sport.ceskatelevize.cz;16.02.2009
-Jan;Růžička;26/27;B;PLZ;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ruzicka.png;Oneplay;26.04.2002
-Aleš;Čech;27/28+1;O;PLZ;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Cech.png;idnes.cz;23.02.1997
-Jakub;Chromiak;27/28+1;O;PLZ;21;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chromiak.png;noviny.sk;01.06.2004
-Jakub;Jeřábek;26/27;O;PLZ;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Jerabek.png;idnes.cz;02.11.2005
-Dylan;Macpherson;26/27+1;O;PLZ;28;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Macpherson.png;elite prospect;12.05.1991
-Daniel;Malák;26/27;O;PLZ;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Malak.png;hokej.cz;27.04.1998
-Igor;Merezhko;26/27;O;PLZ;28;P;UKR;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Merezhko.png;Plzen;13.09.2002
-Carter;Robertson;26/27+1;O;PLZ;26;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Robertson.png;denik.cz;30.04.1998
-Kristians;Rubins;26/27;O;PLZ;28;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rubins.png;hokej.cz;15.01.2000
-Matyáš;Filip;26/27;C;PLZ;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Filip.png;denik.cz;11.12.1997
-Jan;Fodor;27/28+1;RW;PLZ;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Fodor.png;český hokej;14.12.2000
-Christophe;Lalancette;27/28;C;PLZ;32;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lalancette.png;elite prospect;26.09.2008
-Jakub;Lev;26/27;C/LW;PLZ;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lev J..png;wikipedia;06.05.1994
-Adam;Měchura;29/30;C/LW;PLZ;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mechura.png;hokej.cz;06.12.1990
-Mikko Artturi;Petman;26/27;RW;PLZ;25;P;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/M.Petman.png;fb - tipsport extraliga;31.01.2003
-Ville Emil;Petman;26/27;C/LW;PLZ;26;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/V.Petman.png;idnes.cz;13.05.2001
-Ondřej;Rohlík;27/28+1;LW;PLZ;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rohlik.png;Oneplay;18.01.2000
-Ivo;Sedláček;26/27;RW;PLZ;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sedlacek.png;Oneplay;17.06.2001
-Jan;Schleiss;27/28;RW/LW;PLZ;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Schleiss.png;elite prospect;12.08.2003
-Dominik;Simon;27/28;C;PLZ;32;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Simon.png;idnes.cz;01.09.1994
-Lukáš;Strnad;28/29;RW;PLZ;22;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Strnad.png;denik.cz;08.08.1994
-Michal;Teplý;26/27+1;LW/RW;PLZ;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Teply.png;sport.cz;14.06.2004
-Adam;Titlbach;27/28;C/LW;PLZ;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Titlbach.png;hokej.cz;27.05.2001
-Richard;Žemlička;27/28+1;F;PLZ;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zemlicka.png;;15.02.2006
-Josef;Kořenář;29/30;B;SPA;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Korenar.png;Veru Masatova photo;04.04.2006
-Jakub;Kovář;26/27;B;SPA;38;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kovar.png;Veru Masatova photo;31.01.1998
-Tomáš;Volevecký;26/27;B;SPA;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Volevecky.png;Sparta;19.07.1988
-Ronald;Knot;27/28;O;SPA;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Knot.png;Veru Masatova photo;27.10.2004
-Jakub;Krejčík;26/27+1;O;SPA;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Krejcik.png;Elite Prospect;03.08.1994
-Dominik;Mašín;30/31;O;SPA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Masin.png;Sparta;25.06.1991
-Matyáš;Michálek;J;O;SPA;16;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Michalek.png;Sparta;01.02.1996
-Dominik;Pavlák;26/27;O;SPA;22;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pavlak.png;Sparta;18.01.2010
-Mark;Pysyk;27/28;O;SPA;34;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pysyk.png;Veru Masatova photo;15.12.2003
-Jan;Rutta;27/28+1;O;SPA;36;P;CZE;;;11.01.1992
-Mikael;Sepälä;26/27;O;SPA;32;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Seppala M..jpg;Veru Masatova photo;29.07.1990
-Niko;Sepälä;26/27;O;SPA;28;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Seppala.png;Sparta;08.03.1994
-Jakub;Sirota;27/28;O;SPA;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sirota.png;Oneplay sport;09.09.1998
-Nino;Tomov;26/27;O;SPA;22;L;BUL;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Tomov.png;Sparta;20.12.1998
-Matěj;Blümel;29/30;RW/LW;SPA;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Blumel.png;iDnes.cz;20.04.2004
-Marek;Daníček;26/27+1;RW;SPA;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Danicek.png;Sparta Praha;31.05.2000
-Martins;Dzierkals;26/27;LW/RW;SPA;29;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Dzierkals.png;Veru Masatova photo;05.09.2006
-Tomáš;Holčák;27/28;C;SPA;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Holcak.png;Sparta Praha;04.04.1997
-Roman;Horák;26/27;C;SPA;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Horak.png;Veru Masatova photo;26.02.2005
-Ondřej;Hrabík;26/27;F;SPA;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrabik O..png;Sparta;21.05.1991
-Vojtěch;Hradec;26/27;C;SPA;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hradec.png?v=2;Mlada Boleslav;06.04.2004
-Filip;Chlapík;28/29;LW/C;SPA;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chlapik.png;Veru Masatova photo;
-Pavel;Kousal;27/28;LW/RW;SPA;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kousal.png;Veru Masatova photo;03.06.1997
-Filip;Kuťák;26/27;C;SPA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kutak.png;Sparta Praha;14.11.1998
-Ondřej;Najman;26/27+1;C/LRW;SPA;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Najman O..png;Veru Masatova photo;21.07.1996
-Jiří;Pospíšil;26/27;F;SPA;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pospisil J..png;Sparta;30.01.1998
-Martin;Procházka;26/27;RW/LW;SPA;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Prochazka M..png;kladensky.denik.cz;17.07.2005
-Matěj;Přibyl;27/28;C/LW;SPA;22;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pribyl.png;Sparta Praha;01.03.1994
-Adam;Raška;26/27;RW/LW;SPA;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Raska.png;Veru Masatova photo;27.05.2004
-Michal;Řepík;27/28;RW;SPA;37;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Repik.png;Veru Masatova photo;25.09.2001
-Jiří;Sekáč;27/28;LW;SPA;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sekac.png;Hokej.cz;31.12.1988
-Devin;Shore;27/28;C;SPA;32;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Shore.png;Veru Masatova photo;10.06.1992
-Michael;Špaček;27/28;C/RW;SPA;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Spacek.png;Veru Masatova photo;19.07.1994
-Petr ;Ton;26/27;F;SPA;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ton.png;Sparta Praha;09.04.1997
-Kristian;Vesalainen;26/27;C/LW;SPA;27;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vesalainen.png;Sparta;02.09.2002
-Denis;Čelko;28/29;B;TRI;18;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Celko.png;Třinec;01.06.1999
-Matáš;Javorek;J;B;TRI;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Javorek.png;Třinec;20.06.2008
-Ondřej;Kacetl;26/27;B;TRI;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kacetl.png;Třinec;18.05.2008
-Marek;Mazanec;27/28;B;TRI;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mazanec.png;Třinec;15.10.1990
-Marián;Adámek;26/27;O;TRI;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Adamek.png;Třinec;18.07.1991
-David ;Aubrecht;26/27;O;TRI;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Aubrecht.png;Liberec;02.10.1997
-Jakub;Galvas;27/28;O;TRI;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Galvas J..png;iDnes.cz;08.06.2000
-David;Holub;J;O;TRI;19;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Holub.png;elite prospect;15.06.1999
-Patrik;Koch;28/29;O;TRI;29;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Koch P..png;Třinec;11.04.2007
-Martin;Marinčin;27/28;O;TRI;34;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Marincin.png;sportweb.pravda.sk;08.12.1996
-David;Musil;26/27;O;TRI;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Musil.png;Třinec;18.02.1992
-Rayen;Petrovický;26/27;O;TRI;24;L;SVK;;;09.04.1993
-Pavel;Průšek;27/28;O;TRI;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Prusek.png;Třinec;27.02.2002
-Filip;Pyrochta;28/29;O;TRI;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pyrochta.png;Třinec;06.02.2006
-Sean;Žuffa;J;O;TRI;17;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zuffa.png;Třinec;24.06.1996
-Jakub;Blahuta;J;F;TRI;17;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Blahuta.png;Třinec;18.03.2009
-Marko;Daňo;27/28;LW/C;TRI;32;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Dano.png;iDnes.cz;30.12.2008
-Oscar;Flynn;28/29;LW;TRI;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Flynn.png;Třinec;30.11.1994
-Patrik;Hrehorčák;26/27;LW;TRI;27;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrehorcak.png;Třinec;19.04.1999
-Petr;Chlán;26/27;C;TRI;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chlan.png;elite prospect;18.03.1999
-Libor;Hudáček;28/29;RW/C;TRI;36;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hudacek.png;Sport.cz;02.06.1999
-Michal;Kovařčík;27/28;C/RW;TRI;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kovarcik M..png;Třinec;07.09.1990
-Ondřej;Kovařčík;26/27;LW;TRI;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kovarcik O..png;Třinec;19.11.1996
-Matěj;Kubiesa;26/27+1;RW;TRI;20;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kubiesa.png;Třinec;10.06.1995
-Daniel;Kurovský;26/27;LW;TRI;28;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kurovsky.png;Třinec;11.09.2006
-Michal;Lazovský;J;F;TRI;17;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lazovsky.png;Graet;04.03.1998
-Michal;Mojžíš;J;F;TRI;16;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mojzis.png;Eurohockey Services;04.05.2009
-Andrej;Nestrašil;27/28;RW/C;TRI;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nestrasil.png;Třinec;11.06.2010
-Jakub;Polášek;J;F;TRI;17;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Polasek.png;elite prospect;22.02.1991
-Miloš;Roman;26/27;C;TRI;27;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Roman.png;Třinec;19.04.2009
-Martin;Růžička;26/27;RW/LW;TRI;40;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ruzicka M..png;elite prospect;11.06.1999
-Michal;Rybnikár;28/29;C;TRI;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rybnikar.png;Třinec;15.12.1985
-René;Řehák;J;F;TRI;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rehak.png;Třinec;19.02.2007
+Jan;Zdráhal;H;O;KOM;35;L;CZE;;;04.02.2006
+Jakub;Zubíček;26/27+1;O;KOM;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zubicek.png;Facebook Kometa Brno;11.09.2003
+Jakub;Brabenec;27/28+1;C/LW;KOM;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Brabenec.png;Hokej.cz;10.06.1992
+Lukáš;Cingel;26/27;C;KOM;34;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Cingel.png;Kometa Brno;05.09.2004
+Jan;Ekrt;26/27;C;KOM;22;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ekrt.png;Kometa Brno;24.12.1992
+Jakub;Flek;27/28+1;LW/RW;KOM;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Flek.png;Kometa Brno;19.06.2006
+Danny;Chludil;26/27+1;LW;KOM;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chludil.png;Kometa Brno;12.06.1991
+Arttu;Ilomaki;26/27;C/RW;KOM;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ilomaki.png;Idnes.cz;04.11.1999
+Andrej;Kollár;26/27;C/W;KOM;27;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kollar.png;Kometa Brno;31.10.2000
+Michal;Kunc;27/28+1;LW/RW;KOM;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kunc.png;Livesport.cz;02.05.1995
+Silvester;Kusko;27/28;C/LW;KOM;31;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kusko.png;Kometa Brno;14.04.1993
+Robert;Leino;27/28;C;KOM;33;P;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Leino.png;Isport.cz;24.05.2005
+David;Moravec;26/27;LW;KOM;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Moravec.png;Isport.cz;22.04.1996
+Kristián;Pospíšil;29/30;LW;KOM;30;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pospisil.png;Isport.cz;08.05.2009
+Tomáš;Selič;J;RW;KOM;17;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Selic.png;Kometa Brno;05.01.1999
+Tobiáš;Vehovský;27/28+1;C;KOM;19;L;CZE;;;08.01.2005
+Maxim;Vehovský;26/27;RW/LW;KOM;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vehovsky.png;Kometa Brno;16.02.1991
+Tomáš;Vondráček;28/29;LW/RW;KOM;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vondracek.png;Veru Masatova photo;28.08.1995
+Adam;Zbořil;27/28;C/LW;KOM;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zboril A..png;Oneplaysport;01.08.1990
+Hynek;Zohorna;26/27;RW/C;KOM;36;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zohorna H..png;Kometa Brno;03.01.1988
+Tomáš;Zohorna;26/27;C/LW;KOM;38;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zohorna T..png;Kometa Brno;16.04.1996
+Dominik;Frodl;28/29;B;KVA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Frodl.jpg;Veru Masatova photo;03.08.2003
+Daniel;Král;26/27;B;KVA;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kral D..jpg;Veru Masatova photo;30.03.1995
+Daniel;Brickley;26/27+1;O;KVA;31;L;USA;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Brickley.png;Karlovy Vary;03.06.2007
+Kryštof;Dyk;26/27;O;KVA;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Dyk.png;Karlovy Vary;27.01.1995
+Elmeri;Eronen;26/27+1;O;KVA;31;P;FIN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Eronen.png;Karlovy Vary;07.06.2005
+Matteo;Kočí;29/30;O;KVA;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koci.png;Karlovy Vary;14.06.2008
+Pavel;Kůrka;J;O;KVA;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kurka.png;Karlovy Vary;06.04.1995
+Roberts;Mamčics;26/27;O;KVA;31;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mamcics.png;Karlovy Vary;08.09.1999
+Josef;Myšák;26/27;O;KVA;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mysak.png;Deník.cz;27.07.2001
+Quinn;Schmiemann;26/27+1;O;KVA;25;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Schmiemann.png;hockeydb.com;02.10.1998
+Tobias;Winberg;26/27+1;O;KVA;28;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Winberg.png;Drbna.cz;21.12.1995
+Ondřej;Beránek;27/28;LW/RW;KVA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Beranek O..jpg;Veru Masatova photo;20.12.2000
+Jan;Bambula;27/28;LW;KVA;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Bambula.png;Eliteprospects.com;01.09.1996
+Jiří;Černoch;28/29;C/RW;KVA;30;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cernoch.jpg;Veru Masatova photo;05.11.1996
+Haralds;Egle;26/27;C/RW;KVA;30;P;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Egle.png;Karlovy Vary;29.05.2001
+Vít;Jiskra;27/28;C/LW;KVA;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jiskra.jpg;Veru Masatova photo;02.06.1996
+Nick;Jones;26/27;C/RW;KVA;30;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jones.jpg;Veru Masatova photo;03.04.2001
+Filip;Koffer;27/28;RW/LW;KVA;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koffer.jpg;Veru Masatova photo;06.07.2000
+Jakub;Minárik;26/27;C;KVA;26;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Minarik.png;Karlovy Vary;12.02.1993
+Tomáš;Redlich;27/28;LW/RW;KVA;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Redlich T..png;Denik.cz;11.03.2004
+Jasurbek;Rustamkhonov;J;F;KVA;19;L;UZB;;;23.03.1993
+Robin;Sapoušek;26/27;C;KVA;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sapousek.jpg;Veru Masatova photo;23.10.2008
+David;Šťastný;26/27;LW;KVA;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Stastny.jpg;Veru Masatova photo;14.04.2005
+Petr;Tomek;26/27+1;C;KVA;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tomek P..jpg;Veru Masatova photo;12.09.1997
+Vojtěch;Váňa;26/27;LW/RW;KVA;20;L;;;;02.10.2000
+Matyáš;Váňa;26/27;C;KVA;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vana.png;Karlovy Vary;22.02.2001
+Petr;Kváča;28/29;B;LIB;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kvaca.png?v=2;Liberec;11.02.2006
+Petr;Hamalčík;26/27;B;LIB;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hamalcik.png?v=2;české noviny;03.06.1998
+Layton;Ahac;26/27;O;LIB;25;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ahac.png?v=2;Liberec;18.11.1999
+Tomáš;Galvas;27/28;O;LIB;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Galvas.png;Sport.cz;05.09.2009
+Tomáš;Hanousek;26/27+1;O;LIB;28;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hanousek.png?v=2;Eliteprospects.com;20.09.1992
+Michal;Ivan;26/27;O;LIB;27;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ivan.png?v=2;Liberec;06.12.2000
+Lukáš;Kachlíř;28/29;O;LIB;17;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kachlir.png?v=2;Drbna.cz;24.12.1997
+Vojtěch;Pilíšek;26/27+1;O;LIB;20;P;CZE;;;10.08.2000
+Radim;Šimek;29/30;O;LIB;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Simek.png?v=2;iDnes.cz;04.05.1992
+Denis;Zeman;29/30;O;LIB;26;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zeman.png?v=2;Liberec;17.06.2004
+Kristaps;Zile;28/29;O;LIB;28;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zile.png?v=2;Liberec;08.08.2002
+Martin;Faško-Rudáš;27/28+1;RW/LW;LIB;26;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Fasko-Rudas.png?v=2;Liberec;30.07.1991
+Tomáš;Filippi;26/27;C;LIB;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Filippi.png?v=2;Liberec;26.03.1997
+Jakub;Hujer;27/28+1;LW/C;LIB;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hujer.png?v=2;Hokej.cz;07.01.2001
+Filip;Jansa;27/28;LW;LIB;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jansa.png?v=2;Hokej.cz;27.07.2005
+Radan;Lenc;27/28;LW/RW;LIB;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Lenc.png?v=2;Hokej.cz;10.08.2004
+Adam;Musil;26/27;C/LW;LIB;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Musil A..png;Liberec;31.08.1997
+Adam;Najman;27/28;C/LW;LIB;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Najman.png?v=2;Liberec;25.09.2001
+Jaromír;Pérez;27/28;LW/RW;LIB;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Perez.png?v=2;Liberec;07.08.2001
+Servác;Petrovský;27/28+1;C/RW;LIB;22;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Petrovsky.png?v=2;sportovy.cas.sk;23.07.1994
+Vasyl;Špilka;26/27+1;LW;LIB;20;L;CZE;;;06.04.1992
+Ondřej;Procházka;26/27+1;LW;LIB;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Prochazka.png?v=2;iDnes.cz;13.10.2002
+Jaromír;Pytlík;26/27+1;C/RW;LIB;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pytlik.png?v=2;Liberec;08.01.2004
+Jakub;Rychlovský;27/28;LW/RW;LIB;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Rychlovsky.png?v=2;Liberec;24.05.1997
+Filip;Sandberg;27/28;C/RW;LIB;32;P;SWE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sandberg.png?v=2;Liberec;26.11.2002
+Jaroslav;Vlach;26/27;LW;LIB;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vlach.png?v=2;Facebook - Hokej a vše kolem;30.01.2004
+Pavel;Čajan;26/27+1;B;LIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cajan.png?v=2;Verva Litvínov;09.01.1991
+Adam;Kubík;26/27+1;B;LIT;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kubik A..png;Verva Litvínov;29.08.2005
+Matej;Tomek;26/27;B;LIT;29;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tomek M..png;Verva Litvínov;22.08.1995
+Ondřej;Baláž;26/27;O;LIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Balaz.png?v=2;Verva Litvínov;07.12.1994
+Vít;Beran;26/27;O;LIT;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Beran.png?v=2;Eliteprospects.com;12.07.1991
+Kevin;Czuczman;27/28;O;LIT;35;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Czuczman.png?v=2;Verva Litvínov;05.10.2006
+Vojtěch;Husinecký;26/27+1;O;LIT;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Husinecky.png?v=2;Verva Litvínov;17.01.2003
+Janis;Jaks;27/28;O;LIT;30;P;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jaks.png?v=2;Sport.cz;16.04.2007
+Michal;Moravčík;26/27;O;LIT;32;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Moravcik.png?v=2;iRozhlas.cz;20.06.2007
+Adam;Polášek;27/28;O;LIT;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Polasek.png?v=2;Verva Litvínov;16.08.2002
+Petr;Soušek;26/27+1;O;LIT;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sousek.png;Eliteprospects.com;07.05.1998
+Stanislav;Svozil;27/28;O;LIT;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Svozil.png;Kometa Brno;24.06.1997
+Filip;Tittl;27/28+1;O;LIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Tittl.png;Slavia Praha;28.06.1992
+Jonáš;Bednařík;26/27+1;C;LIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Bednarik.png?v=2;Verva Litvínov;12.01.1995
+Michal;Gut;26/27+1;C;LIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Gut.png?v=2;Verva Litvínov;28.01.1997
+Martin;Havelka;27/28;LW/RW;LIT;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Havelka.png?v=2;Verva Litvínov;08.11.1995
+Josef;Jícha;26/27;C/LW;LIT;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jicha.png?v=2;Verva Litvínov;07.11.1993
+Ondřej;Jurčík;26/27+1;C;LIT;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jurcik.png?v=2;Verva Litvínov;10.07.2005
+David;Kämpf;28/29;C;LIT;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kampf.png?v=2;Sport.cz;26.06.2001
+David;Kaše;28/29;C/LW;LIT;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kase D..png;iSport.cz;23.01.1996
+Ondřej;Najman;26/27+1;C/LRW;LIT;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Najman O..png;Veru Masatova photo;05.05.2007
+Ondřej;Kaše;28/29;RW;LIT;31;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kase O..png;iDnes.cz;20.02.2002
+Petr;Koblasa;27/28;RW;LIT;33;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koblasa.png?v=2;Verva Litvínov;19.11.1999
+Matěj;Maštalířský;26/27;LW/RW;LIT;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mastalirsky.png?v=2;Verva Litvínov;19.04.1990
+Theodor;Pištěk;26/27;RW/LW;LIT;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pistek.png?v=2;Oneplaysport.cz;22.06.2001
+Jan;Peroutka;26/27;C/LW;LIT;20;L;CZE;;;29.01.1998
+Matúš;Sukel;26/27;C;LIT;30;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sukel.png?v=2;Verva Litvínov;29.05.2006
+Jan;Šprynar;26/27;RW;LIT;;P;CZE;;;07.09.1992
+Viktor;Šámal;26/27+1;F;LIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Samal.png?v=2;Verva Litvínov;17.09.2003
+Tomáš;Urban;Hostování;C/LW;LIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Urban.png;Verva Litvínov;19.12.2001
+Pawel;Zygmunt;26/27;RW;LIT;27;P;POL;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zygmunt.png?v=2;Sport.cz;18.09.2003
+Denis;Godla;26/27;B;MBL;31;L;SVK;;;20.07.1992
+Dominik;Furch;26/27;B;MBL;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Furch.png?v=2;Veru Masatova photo;26.03.2003
+Vojtěch;Mokry;28/29;B;MBL;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mokry.png?v=2;Mlada Boleslav;11.08.2005
+Vojtěch;Budík;26/27;O;MBL;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Budik.png?v=2;Mlada Boleslav;20.10.2005
+Adam Martin;Hlinský;26/27;O;MBL;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hlinsky.png?v=2;Mlada Boleslav;03.08.1992
+Adam;Jánošík;27/28;O;MBL;34;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Janosik.png?v=2;Mlada Boleslav;21.07.1990
+Karel;Křepelka;27/28;O;MBL;23;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Krepelka.png?v=2;Mlada Boleslav;07.05.1992
+Šimon;Kubíček;27/28;O;MBL;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kubicek.png?v=2;Mlada Boleslav;24.02.2004
+David;Moravec;27/28;O;MBL;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Moravec D..png;Mlada Boleslav;15.05.2002
+Filip;Pavlík;26/27;O;MBL;34;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pavlik F..png;Mlada Boleslav;28.11.1994
+Adam;Vlasák;26/27;O;MBL;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vlasak.png?v=2;Mlada Boleslav;23.03.1993
+Miks;Tumanovs;26/27;O;MBL;25;L;LAT;;;18.08.1997
+Vojtěch;Vochvest;26/27;O;MBL;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vochvest.png?v=2;Mlada Boleslav;20.10.1997
+Petr;Zámorský;27/28;O;MBL;34;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zamorsky.png?v=2;Mlada Boleslav;09.05.2006
+Jan;Buchtele;26/27;LW;MBL;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Buchtele.png?v=2;Mlada Boleslav;09.03.2002
+Tomáš;Fořt;27/28;C;MBL;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Fort.png?v=2;Veru Masatova photo;12.10.2004
+Matěj;Gardoň;28/29;LW;MBL;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Gardon.png?v=2;Mlada Boleslav;24.02.1998
+Felikss;Gavars;26/27;F;MBL;24;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Gavars.png?v=2;Mlada Boleslav;04.07.2007
+Dávid;Gríger;27/28;C/RW;MBL;32;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Griger.png?v=2;Oneplay sport;18.02.1999
+Tomáš;Hyka;26/27;RW;MBL;33;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hyka.png;Veru Masatova photo;23.07.1993
+Steven;Jandric;26/27;LW;MBL;29;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jandric.png?v=2;Mlada Boleslav;09.10.1995
+Radek;Koblížek;27/28;RW/LW;MBL;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koblizek.png?v=2;Mlada Boleslav;08.08.2002
+Patrik;Král;26/27;F;MBL;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kral P..png;Mlada Boleslav;22.02.2005
+Jakub;Lichtag;26/27;LW/RW;MBL;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Lichtag.png?v=2;Mlada Boleslav;31.01.1996
+Vojtěch;Malínek;27/28;C;MBL;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Malinek.png?v=2;Mlada Boleslav;02.05.1999
+Imrich;Maxin;27/28+1;F;MBL;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Maxin.png?v=2;Mlada Boleslav;26.04.2007
+Antoine;Morand;26/27;C/W;MBL;27;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Morand.png?v=2;Mladá Boleslav;09.07.1997
+Aleksi;Rekonen;27/28;LW/C;MBL;33;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Rekonen.png?v=2;Mlada Boleslav;02.10.1997
+Pavol;Skalický;28/29;C/RW;MBL;31;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Skalicky.png?v=2;Veru Masatova photo;04.07.1996
+Jan;Závora;26/27;C;MBL;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zavora.png?v=2;Mlada Boleslav;13.02.2001
+Jan;Kasal;26/27;B;MHK;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kasal.png?v=2;Mountfield hk;12.07.1991
+Stanislav;Škorvánek;27/28;B;MHK;30;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Skorvanek.png?v=2;Veru Masatova photo;08.05.2001
+Tomáš;Vomáčka;27/28;B;MHK;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vomacka.png?v=2;Mountfield hk;13.04.1998
+Štěpán;Černý;26/27+1;O;MHK;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cerny S..png;Mountfield hk;08.06.2001
+Petr;Kalina;27/28;O;MHK;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kalina.png?v=2;Veru Masatova photo;14.10.1998
+Anders;Koch;26/27+1;O;MHK;29;L;DEN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Koch A..png;Mountfield hk;18.04.1994
+T.J.;Melancon;26/27;O;MHK;30;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Melancon.png?v=2;Livesport;05.06.1997
+Dávid;Mudrák;27/28;O;MHK;25;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mudrak.png?v=2;Hokej.cz;17.01.1995
+Martin;Pláněk;26/27+1;O;MHK;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Planek.png?v=2;Veru Masatova photo;07.10.1990
+David;Sýkora;27/28;O;MHK;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sykora.png?v=2;Mountfield hk;29.03.1996
+"Tomáš;";Hamara;27/28;O;MHK;22;L;CZE;;;29.10.1992
+Ondřej;Vála;28/29;O;MHK;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vala.png;Motor ČB;27.03.2007
+Michael;Vukojevic;27/28;O;MHK;25;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vukojevic.png?v=2;Veru Masatova photo;18.02.1998
+Viliam;Čacho;27/28;C;MHK;28;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cacho.png?v=2;Hokej.cz;15.10.1994
+Aleš;Jergl;28/29;RW;MHK;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Jergl.png?v=2;Veru Masatova photo;08.07.1996
+Kevin;Klíma;27/28;LW/C;MHK;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Klima Kev..jpg;Veru Masatova photo;05.08.1990
+Martin;Kohout;27/28;LW;MHK;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kohout.png?v=2;Hokej.cz;25.03.1998
+Robert;Kousal;26/27+1;C/LW;MHK;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kousal R..png;Mountfield hk;01.02.2008
+Patrik;Miškář;27/28;C;MHK;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Miskar.png?v=2;Livesport.cz;23.07.2006
+Markus;Nenonen;26/27;LW/RW;MHK;34;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Nenonen.png?v=2;Mountfield hk;09.04.1995
+Steve;Moses;08.01.2027;RW/LW;MHK;37;P;USA;;;13.02.2002
+Dominik;Pavlík;27/28;C;MHK;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pavlik D..png;Mountfield hk;25.07.1993
+Radovan;Pavlík;28/29;LW/RW;MHK;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pavlik R..png;Hokej.cz;04.06.1997
+Jordann;Perret;27/28;RW;MHK;32;L;FRA;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Perret.png?v=2;Mountfield hk;15.08.1997
+Radek;Pilař;26/27+1;F/D;MHK;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Pilar.png?v=2;Hokej.cz;17.05.1991
+Lukáš;Radil;28/29;LW/RW;MHK;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Radil.png?v=2;Sport.cz;11.03.1993
+Alex;Tamáši;28/29;C;MHK;28;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tamasi.png?v=2;Rimava.sk;06.02.2002
+Ondrej;Tariška;27/28+1;F;MHK;18;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tariska.png?v=2;Mountfield hk;02.04.1986
+Jan;Vyvial;26/27+1;F;MHK;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vyvial.png?v=2;Mountfield hk;25.08.1991
+Patrik;Zdráhal;27/28;LW/RW;MHK;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Zdrahal.png?v=2;Salonkyhk.cz;06.09.2001
+Oldřich;Cichoň;26/27;B;OLO;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cichon.png?v=2;Olomouc;11.05.2001
+Matěj;Machovský;27/28;B;OLO;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Machovsky.png?v=2;Fb - Olomouc;24.09.1997
+Trevor;Cosgrove;26/27;O;OLO;29;L;USA;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cosgrove.png?v=2;Olomouc;16.01.2000
+Tomáš;Černý;27/28;O;OLO;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cerny.png?v=2;Olomouc;16.05.2003
+Ralfs;Freibergs;26/27+1;O;OLO;35;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Freibergs.png;Oneplaysport;30.05.2003
+Petr;Gewiese;27/28;O;OLO;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Gewiese.png;Mladá Boleslav;19.04.1997
+Michal;Hrádek;27/28;O;OLO;24;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hradek.png?v=2;Oneplaysport;28.05.1999
+Jiří;Ondrušek;26/27;O;OLO;40;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ondrusek.png?v=2;Olomouc;20.12.2002
+Dalibor;Řezníček;26/27;O;OLO;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Reznicek.png?v=2;Olomouc;26.05.1999
+Adam;Rutar;27/28;O;OLO;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Rutar.png?v=2;Olomouc;27.02.1991
+Evan;Stella;26/27;O;OLO;25;L;SWE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Stella.png?v=2;Olomouc;28.07.2000
+Lukáš;Anděl;26/27;C;OLO;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Andel.png?v=2;Olomouc;30.03.1997
+Carl;Berglund;26/27;C/LW;OLO;26;L;SWE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Berglund.png;ESPN;22.12.1997
+Daniel;Herčík;27/28+1;RW/LW;OLO;23;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hercik.png;Dynamo Pardubice;16.08.1999
+Jakub;Kos;26/27;LW/C;OLO;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kos.png;Hokej.cz;29.02.2004
+Rok;Macuh;26/27;C/LW;OLO;29;L;SLO;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Macuh.png?v=2;Olomouc;18.09.2001
+Ondřej;Matýs;26/27;LW;OLO;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Matys.png?v=2;Olomouc;24.07.2003
+Daniel;Ministr;26/27;LW/RW;OLO;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ministr.png?v=2;Olomouc;21.12.1993
+Jakub;Navrátil;27/28;LW;OLO;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Navratil.png?v=2;Olomouc;22.05.1992
+Jakub;Orsava;26/27;LW/RW;OLO;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Orsava.png?v=2;Olomouc;26.01.1993
+Karel;Plášek;27/28;LW;OLO;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Plasek.png?v=2;olomoucky.rej.cz;07.05.1995
+Matúš;Spodniak;26/27;C/LW;OLO;28;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Spodniak.png;Elite Prospect;13.08.1997
+Martin;Štohanzl;27/28;C;OLO;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Stohanzl.png?v=2;Olomouc;17.02.1995
+Michal;Tomeček;27/28;C/LW;OLO;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tomecek.png?v=2;Olomouc;02.08.2000
+David;Vitouch;27/28+1;C/LW;OLO;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vitouch D..png;Idnes.cz;20.05.1996
+Michal;Vitouch;27/28;F;OLO;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Vitouch M..png;Olomouc;09.02.2002
+Malcolm;Subban;26/27;B;PCE;32;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Subban.png;Pardubice;16.04.2007
+Roman;Will;27/28;B;PCE;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Will.png;Veru Masatova photo;10.12.1985
+Peter;Čerešňák;27/28;O;PCE;33;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ceresnak.png;Veru Masatova photo;02.10.1999
+Tomáš;Dvořák;28/29;O;PCE;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Dvorak.png;Veru Masatova photo;06.07.1999
+Daniel;Gazda;27/28;O;PCE;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Gazda.png;Pardubice;21.12.1999
+Jan;Košťálek;26/27;O;PCE;31;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kostalek.png;Elite Prospect;28.03.2000
+John;Ludvig;27/28;O;PCE;26;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Ludvig.png;Pardubice;18.11.1995
+Jan;Ščotka;27/28;O;PCE;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Scotka.png;Eliteprospects.com;01.09.1992
+Miguel;Tourigny;26/27+1;O;PCE;24;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tourigny.png;isport.cz;10.06.1993
+Teodor;Vápeník;26/27;O;PCE;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vapenik.png;Pardubice;25.02.1993
+Roman;Červenka;27/28;LW/RW;PCE;41;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Cervenka.png;Veru Masatova photo;05.11.1996
+Martin;Kaut;33/34;RW;PCE;27;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kaut.png;Veru Masatova photo;02.07.1987
+Miloš;Kelemen;29/30;RW/LW;PCE;27;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kelemen.png;Veru Masatova photo;11.07.1993
+Jáchym;Kondelík;29/30;C;PCE;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Kondelik.png;Veru Masatova photo;10.02.1996
+Jakub;Lauko;27/28;C/LW;PCE;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Lauko.png;Veru Masatova photo;16.02.2009
+Jan;Mandát;27/28;C/LW;PCE;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Mandat.png;Veru Masatova photo;26.04.2002
+Tomáš;Nosek;30/31;C/LW;PCE;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Nosek.png;Pardubice;23.02.1997
+Patrik;Poulíček;26/27;C;PCE;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Poulicek.png;hokej.cz;01.06.2004
+Lukáš;Sedlák;29/30;C/LW;PCE;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sedlak.png;Veru Masatova photo;02.11.2005
+Jiří;Smejkal;28/29;LW/C;PCE;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Smejkal.png;Veru Masatova photo;12.05.1991
+Vladimír;Sobotka;26/27;C/LW;PCE;39;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Sobotka.png;Pardubice;27.04.1998
+Matěj;Stránský;29/30;RW/LW;PCE;33;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Stransky.png;Pardubice;13.09.2002
+David;Tomášek;30/31;C/RW;PCE;30;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Tomasek.png;Pardubice;30.04.1998
+Matúš;Válek;27/28+1;LW/C;PCE;17;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Valek.png?v=2;Pardubice;15.01.2000
+Nick;Malík;27/28;B;PLZ;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Malik.png;sport.ceskatelevize.cz;11.12.1997
+Jan;Růžička;26/27;B;PLZ;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ruzicka.png;Oneplay;14.12.2000
+Aleš;Čech;27/28+1;O;PLZ;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Cech.png;idnes.cz;26.09.2008
+Jakub;Chromiak;27/28+1;O;PLZ;21;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chromiak.png;noviny.sk;06.05.1994
+Jakub;Jeřábek;26/27;O;PLZ;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Jerabek.png;idnes.cz;06.12.1990
+Dylan;Macpherson;26/27+1;O;PLZ;28;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Macpherson.png;elite prospect;31.01.2003
+Daniel;Malák;26/27;O;PLZ;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Malak.png;hokej.cz;13.05.2001
+Igor;Merezhko;26/27;O;PLZ;28;P;UKR;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Merezhko.png;Plzen;18.01.2000
+Carter;Robertson;26/27+1;O;PLZ;26;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Robertson.png;denik.cz;17.06.2001
+Kristians;Rubins;26/27;O;PLZ;29;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rubins.png;hokej.cz;12.08.2003
+Matyáš;Filip;29/30;C;PLZ;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Filip.png;denik.cz;01.09.1994
+Jan;Fodor;27/28+1;RW;PLZ;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Fodor.png;český hokej;08.08.1994
+Christophe;Lalancette;27/28;C;PLZ;32;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lalancette.png;elite prospect;14.06.2004
+Jakub;Lev;26/27;C/LW;PLZ;36;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lev J..png;wikipedia;27.05.2001
+Adam;Měchura;29/30;C/LW;PLZ;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mechura.png;hokej.cz;15.02.2006
+Mikko Artturi;Petman;26/27;RW;PLZ;25;P;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/M.Petman.png;fb - tipsport extraliga;04.04.2006
+Ville Emil;Petman;26/27;C/LW;PLZ;26;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/V.Petman.png;idnes.cz;31.01.1998
+Ondřej;Rohlík;27/28+1;LW;PLZ;25;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Rohlik.png;Oneplay;19.07.1988
+Ivo;Sedláček;26/27;RW;PLZ;23;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sedlacek.png;Oneplay;27.10.2004
+Jan;Schleiss;27/28;RW/LW;PLZ;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Schleiss.png;elite prospect;03.08.1994
+Dominik;Simon;27/28;C;PLZ;32;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Simon.png;idnes.cz;25.06.1991
+Lukáš;Strnad;28/29;RW;PLZ;22;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Strnad.png;denik.cz;01.02.1996
+Michal;Teplý;26/27+1;LW/RW;PLZ;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Teply.png;sport.cz;18.01.2010
+Adam;Titlbach;27/28;C/LW;PLZ;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Titlbach.png;hokej.cz;15.12.2003
+Richard;Žemlička;27/28+1;F;PLZ;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zemlicka.png;;11.01.1992
+Josef;Kořenář;29/30;B;SPA;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Korenar.png;Veru Masatova photo;29.07.1990
+Jakub;Kovář;26/27;B;SPA;38;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kovar.png;Veru Masatova photo;08.03.1994
+Tomáš;Volevecký;26/27;B;SPA;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Volevecky.png;Sparta;09.09.1998
+Ronald;Knot;27/28;O;SPA;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Knot.png;Veru Masatova photo;20.12.1998
+Jakub;Krejčík;26/27+1;O;SPA;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Krejcik.png;Elite Prospect;20.04.2004
+Dominik;Mašín;30/31;O;SPA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Masin.png;Sparta;31.05.2000
+Matyáš;Michálek;J;O;SPA;16;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Michalek.png;Sparta;05.09.2006
+Dominik;Pavlák;26/27;O;SPA;22;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pavlak.png;Sparta;04.04.1997
+Mark;Pysyk;27/28;O;SPA;34;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pysyk.png;Veru Masatova photo;26.02.2005
+Jan;Rutta;27/28+1;O;SPA;36;P;CZE;;;21.05.1991
+Mikael;Sepälä;26/27;O;SPA;32;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Seppala M..jpg;Veru Masatova photo;06.04.2004
+Niko;Sepälä;26/27;O;SPA;28;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Seppala.png;Sparta;
+Jakub;Sirota;27/28;O;SPA;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sirota.png;Oneplay sport;03.06.1997
+Nino;Tomov;26/27;O;SPA;22;L;BUL;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Tomov.png;Sparta;14.11.1998
+Matěj;Blümel;29/30;RW/LW;SPA;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Blumel.png;iDnes.cz;21.07.1996
+Marek;Daníček;26/27+1;RW;SPA;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Danicek.png;Sparta Praha;30.01.1998
+Martins;Dzierkals;26/27;LW/RW;SPA;29;L;LAT;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Dzierkals.png;Veru Masatova photo;17.07.2005
+Tomáš;Holčák;27/28;C;SPA;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Holcak.png;Sparta Praha;01.03.1994
+Roman;Horák;26/27;C;SPA;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Horak.png;Veru Masatova photo;27.05.2004
+Ondřej;Hrabík;26/27;F;SPA;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrabik O..png;Sparta;25.09.2001
+Vojtěch;Hradec;26/27;C;SPA;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Hradec.png?v=2;Mlada Boleslav;31.12.1988
+Filip;Chlapík;28/29;LW/C;SPA;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chlapik.png;Veru Masatova photo;10.06.1992
+Pavel;Kousal;27/28;LW/RW;SPA;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kousal.png;Veru Masatova photo;19.07.1994
+Filip;Kuťák;26/27;C;SPA;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kutak.png;Sparta Praha;09.04.1997
+Jiří;Pospíšil;26/27;F;SPA;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pospisil J..png;Sparta;02.09.2002
+Martin;Procházka;26/27;RW/LW;SPA;32;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Prochazka M..png;kladensky.denik.cz;01.06.1999
+Matěj;Přibyl;27/28;C/LW;SPA;22;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pribyl.png;Sparta Praha;20.06.2008
+Adam;Raška;26/27;RW/LW;SPA;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Raska.png;Veru Masatova photo;18.05.2008
+Michal;Řepík;27/28;RW;SPA;37;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Repik.png;Veru Masatova photo;15.10.1990
+Jiří;Sekáč;27/28;LW;SPA;34;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sekac.png;Hokej.cz;18.07.1991
+Devin;Shore;27/28;C;SPA;32;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Shore.png;Veru Masatova photo;02.10.1997
+Michael;Špaček;27/28;C/RW;SPA;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Spacek.png;Veru Masatova photo;08.06.2000
+Petr ;Ton;26/27;F;SPA;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ton.png;Sparta Praha;15.06.1999
+Kristian;Vesalainen;26/27;C/LW;SPA;27;L;FIN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vesalainen.png;Sparta;11.04.2007
+Ondřej;Kacetl;26/27;B;TRI;36;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kacetl.png;Třinec;08.12.1996
+Marek;Mazanec;27/28;B;TRI;35;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Mazanec.png;Třinec;18.02.1992
+Marian;Adámek;26/27;O;TRI;29;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Adamek.png;Třinec;09.04.1993
+David ;Aubrecht;26/27;O;TRI;26;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Aubrecht.png;Liberec;27.02.2002
+Jakub;Galvas;27/28;O;TRI;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Galvas J..png;iDnes.cz;06.02.2006
+Patrik;Koch;28/29;O;TRI;30;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Koch P..png;Třinec;24.06.1996
+Martin;Marinčin;27/28;O;TRI;34;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Marincin.png;sportweb.pravda.sk;18.03.2009
+David;Musil;26/27;O;TRI;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Musil.png;Třinec;30.12.2008
+Pavel;Průšek;27/28;O;TRI;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Prusek.png;Třinec;30.11.1994
+Filip;Pyrochta;28/29;O;TRI;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pyrochta.png;Třinec;19.04.1999
+Marko;Daňo;27/28;LW/C;TRI;32;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Dano.png;iDnes.cz;18.03.1999
+Oscar;Flynn;28/29;LW;TRI;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Flynn.png;Třinec;02.06.1999
+Patrik;Hrehorčák;26/27;LW;TRI;27;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrehorcak.png;Třinec;07.09.1990
+Petr;Chlán;26/27;C;TRI;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Chlan.png;elite prospect;19.11.1996
+Libor;Hudáček;28/29;RW/C;TRI;36;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hudacek.png;Sport.cz;10.06.1995
+Michal;Kovařčík;27/28;C/RW;TRI;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kovarcik M..png;Třinec;11.09.2006
+Ondřej;Kovařčík;26/27;LW;TRI;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kovarcik O..png;Třinec;04.03.1998
+Matěj;Kubiesa;26/27+1;RW;TRI;20;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kubiesa.png;Třinec;04.05.2009
+Daniel;Kurovský;26/27;LW;TRI;28;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kurovsky.png;Třinec;11.06.2010
+Michal;Lazovský;J;F;TRI;17;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Lazovsky.png;Graet;22.02.1991
+Andrej;Nestrašil;27/28;RW/C;TRI;35;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nestrasil.png;Třinec;19.04.2009
+Jakub;Polášek;J;F;TRI;17;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Polasek.png;elite prospect;11.06.1999
+Miloš;Roman;26/27;C;TRI;27;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Roman.png;Třinec;15.12.1985
+Martin;Růžička;26/27;RW/LW;TRI;40;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Ruzicka M..png;elite prospect;19.02.2007
 Robin;Švančara;28/29;LW;TRI;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Svancara R..png;Třinec;25.01.2008
-Filip;Vlk;J;LW;TRI;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vlk.png;Třinec;22.05.2007
-Daniel;Voženílek;27/28;LW/RW;TRI;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vozenilek.png;Třinec;01.06.2008
-Dominik;Hrachovina;28/29;B;VIT;32;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrachovina.png;ceskobudejovicky.denik.cz;10.02.1996
-Patrik;Švančara;26/27+1;B;VIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Svancara.png;Vítkovice;29.08.1994
-Patrik;Brůna;26/27+1;O;VIT;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Bruna.png;hokej.cz;25.05.2002
-Patrik;Demel;28/29;O;VIT;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Demel.png;hokej.cz;27.04.2004
-Alex;Drábek;26/27;O;VIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Drabek.png;hokej.cz;28.11.1995
-Tomáš;Herman;26/27+1;O;VIT;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Herman.png;valassky.denik.cz;03.03.2007
-Rhett;Holland;27/28;O;VIT;33;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Holland.png;Vítkovice;25.05.2006
-Samuel;Kňažko;26/27;O;VIT;24;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Knazko.png;Vítkovice;25.09.1993
-John;Leahy;26/27;O;VIT;29;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Leahy.png;Oneplay sport;07.08.2002
-Mateusz;Majkowski;26/27;O;VIT;19;L;POL;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Majkowski.png;Hokej.net;29.04.1997
-Tomáš;Pavelka;27/28;O;VIT;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pavelka.png;moravskoslezky.denik.cz;14.01.2007
-Vojtěch;Port;26/27;O;VIT;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Port.png;elite prospect;29.05.1993
-Tomáš;Tomaškovič;26/27+1;O;VIT;19;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Tomaskovic.png;elite prospect;03.08.2005
-Josh;Wesley;26/27;O;VIT;30;P;USA;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Wesley.png;moravskoslezky.denik.cz;24.06.2007
-Jakub;Zbořil;26/27;O;VIT;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zboril J..png;Oneplay sport;09.04.1996
-Jindřich;Abdul;26/27;RW/LW;VIT;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Abdul.png;iSport.cz;21.02.1997
-Jan;Bernovský;26/27;RW;VIT;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Bernovsky.png;hokej.cz;01.02.1996
-David;Cienciala;26/27;C/LW;VIT;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Cienciala.png;Vítkovice;24.03.2001
-Šimon;Fašner;26/27;C/LW;VIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Fasner.png;moravskoslezky.denik.cz;01.12.1995
-Sebastian;Glas;27/28+1;C;VIT;19;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Glas.png;hokej.cz;06.06.2007
-Jan;Hladonik;26/27;C/LW;VIT;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hladonik.png;livesport;15.12.2006
-Marek;Hrivík;26/27+1;C/LW;VIT;35;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrivik.png;hokej.cz;18.08.1999
-Marek;Kalus;27/28;LW;VIT;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kalus.png;Vítkovice;28.08.1991
-Jakub;Lacka;26/27;LW;VIT;28;P;SVK;;;22.07.1993
-Krzysztof;Macias;26/27;C;VIT;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Macias.png;moravskoslezky.denik.cz;20.11.1998
-Michael;Nazad;26/27+1;C/LW;VIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nazad.png;Vítkovice;14.05.2004
-Anthony;Nellis;27/28;C/LW;VIT;32;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nellis.png;Oneplay sport;28.04.2007
-Dominik;Petr;26/27+1;C/LW;VIT;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Petr.png;Vítkovice;10.09.1994
-Jan;Šír;27/28;C/RW;VIT;26;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sir.png;Vítkovice;30.04.2005
-Šimon;Stránský;28/29;LW/C;VIT;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Stransky S..png;Vítkovice;26.01.2000
-Michal;Šebesta;27/28+1;C;VIT;17;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sebesta.png;ceskyhokej.cz;21.12.1997
-Chad;Yetman;26/27;C/RW;VIT;26;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Yetman.png;iSport.cz;10.12.2008
+Daniel;Voženílek;27/28;LW/RW;TRI;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Vozenilek.png;Třinec;22.05.2007
+Dominik;Hrachovina;28/29;B;VIT;32;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrachovina.png;ceskobudejovicky.denik.cz;01.06.2008
+Patrik;Švančara;26/27+1;B;VIT;24;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Svancara.png;Vítkovice;10.02.1996
+Patrik;Brůna;26/27+1;O;VIT;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Bruna.png;hokej.cz;29.08.1994
+Patrik;Demel;28/29;O;VIT;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Demel.png;hokej.cz;25.05.2002
+Alex;Drábek;27/28;O;VIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Drabek.png;hokej.cz;27.04.2004
+Tomáš;Herman;26/27+1;O;VIT;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Herman.png;valassky.denik.cz;28.11.1995
+Rhett;Holland;27/28;O;VIT;33;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Holland.png;Vítkovice;03.03.2007
+Samuel;Kňažko;26/27;O;VIT;24;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Knazko.png;Vítkovice;25.05.2006
+John;Leahy;26/27;O;VIT;29;L;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Leahy.png;Oneplay sport;25.09.1993
+Mateusz;Majkowski;26/27;O;VIT;19;L;POL;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Majkowski.png;Hokej.net;07.08.2002
+Tomáš;Pavelka;27/28;O;VIT;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Pavelka.png;moravskoslezky.denik.cz;29.04.1997
+Vojtěch;Port;26/27;O;VIT;21;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Port.png;elite prospect;14.01.2007
+Tomáš;Tomaškovič;26/27+1;O;VIT;19;P;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Tomaskovic.png;elite prospect;29.05.1993
+Jakub;Zbořil;26/27;O;VIT;29;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zboril J..png;Oneplay sport;03.08.2005
+Jindřich;Abdul;26/27;RW/LW;VIT;30;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Abdul.png;iSport.cz;24.06.2007
+Jan;Bernovský;26/27;RW;VIT;25;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Bernovsky.png;hokej.cz;09.04.1996
+David;Cienciala;26/27;C/LW;VIT;31;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Cienciala.png;Vítkovice;21.02.1997
+Jordan;Martel;H;RW/LW;VIT;28;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH-web/main/foto_hrac/Martel.png?v=2;sport.cz;01.02.1996
+Šimon;Fasner;26/27;C/LW;VIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Fasner.png;moravskoslezky.denik.cz;24.03.2001
+Sebastian;Glas;26/27;C;VIT;19;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Glas.png;hokej.cz;01.12.1995
+Jan;Hladonik;26/27;C/LW;VIT;27;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hladonik.png;livesport;06.06.2007
+Marek;Hrivík;26/27+1;C/LW;VIT;35;L;SVK;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Hrivik.png;hokej.cz;15.12.2006
+Marek;Kalus;27/28;LW;VIT;33;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Kalus.png;Vítkovice;18.08.1999
+Jakub;Lacka;26/27+1;LW;VIT;28;P;SVK;;;28.08.1991
+Krzysztof;Macias;26/27;C;VIT;22;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Macias.png;moravskoslezky.denik.cz;22.07.1993
+Michael;Nazad;26/27+1;C/LW;VIT;19;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nazad.png;Vítkovice;20.11.1998
+Anthony;Nellis;27/28;C/LW;VIT;32;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Nellis.png;Oneplay sport;14.05.2004
+Dominik;Petr;26/27+1;C/LW;VIT;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Petr.png;Vítkovice;28.04.2007
+Jan;Šír;27/28;C/RW;VIT;26;P;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sir.png;Vítkovice;10.09.1994
+Šimon;Stránský;28/29;LW/C;VIT;28;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Stransky S..png;Vítkovice;30.04.2005
+Michal;Šebesta;27/28+1;C;VIT;18;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Sebesta.png;ceskyhokej.cz;26.01.2000
+Chad;Yetman;26/27;C/RW;VIT;26;P;CAN;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Yetman.png;iSport.cz;21.12.1997
+Matěj;Žídek;26/27+2;LW/RW;VIT;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zidek.png;hokej.cz;10.12.2008
 Matěj;Žídek;26/27+2;LW/RW;VIT;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zidek.png;hokej.cz;18.02.2000
 Matěj;Žídek;26/27+2;LW/RW;VIT;20;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Zidek.png;hokej.cz;25.03.2006
 Dominik;Petr;26/27+1;C/LW;VIT;21;L;CZE;https://raw.githubusercontent.com/Adamos1511/ELH_web/main/foto_hrac/Petr.png;Vítkovice;
